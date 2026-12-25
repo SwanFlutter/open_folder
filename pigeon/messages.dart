@@ -14,8 +14,7 @@ import 'package:pigeon/pigeon.dart';
     cppOptions: CppOptions(namespace: 'open_folder'),
     gobjectHeaderOut: 'linux/messages.g.h',
     gobjectSourceOut: 'linux/messages.g.cc',
-    kotlinOut:
-        'android/src/main/kotlin/com/example/open_folder/Messages.g.kt',
+    kotlinOut: 'android/src/main/kotlin/com/example/open_folder/Messages.g.kt',
     kotlinOptions: KotlinOptions(package: 'com.example.open_folder'),
     swiftOut: [
       'ios/open_folder/Sources/open_folder/Messages.g.swift',
@@ -23,22 +22,13 @@ import 'package:pigeon/pigeon.dart';
     ],
   ),
 )
-enum ResultType {
-  done,
-  fileNotFound,
-  error,
-  noAppToOpen,
-  permissionDenied,
-}
+enum ResultType { done, fileNotFound, error, noAppToOpen, permissionDenied }
 
 class OpenFolderResult {
   final ResultType type;
   final String? message;
 
-  OpenFolderResult({
-    required this.type,
-    this.message,
-  });
+  OpenFolderResult({required this.type, this.message});
 }
 
 @HostApi()
