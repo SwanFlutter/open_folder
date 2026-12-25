@@ -1,0 +1,43 @@
+name: open_folder
+description: "A Flutter plugin to open folders on Android, iOS, macOS, Windows, and Linux platforms."
+version: 1.0.0
+homepage: https://github.com/SwanFlutter/open_folder
+repository: https://github.com/SwanFlutter/open_folder
+issue_tracker: https://github.com/SwanFlutter/open_folder/issues1
+
+
+environment:
+  sdk: ^3.14.3
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  meta: ^1.19.0
+  plugin_platform_interface: ^2.1.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  pigeon: ^29.0.1
+
+
+flutter:
+ 
+  plugin:
+    platforms:
+      android:
+        package: com.example.open_folder
+        pluginClass: OpenFolderPlugin
+      ios:
+        pluginClass: OpenFolderPlugin
+      linux:
+        pluginClass: OpenFolderPlugin
+      macos:
+        pluginClass: OpenFolderPlugin
+      windows:
+        pluginClass: OpenFolderPluginCApi
+
+  
+  

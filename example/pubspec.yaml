@@ -1,0 +1,26 @@
+name: open_folder_example
+description: "Demonstrates how to use the open_folder plugin."
+publish_to: 'none'
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  open_folder:
+    path: ../
+
+  cupertino_icons: ^2.0.0
+  material_ui: ^1.14.0
+
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
